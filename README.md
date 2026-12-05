@@ -2,6 +2,8 @@
 
 A polyrhythmic piano-roll looper for the **OP-1 field** running open-field.
 
+![looplanes playing seven lanes, some at their own speed and one offset](looplanes.gif)
+
 `looplanes` records one lane per pitch. Hold **shift** on the sequencer page and
 play an idea freely; release shift and it loops. Nothing is quantised: notes
 keep the timing, length and velocity you played. From the first take's length
