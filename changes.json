@@ -1,0 +1,18 @@
+{
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-05",
+      "items": [
+        "Record by holding shift on the sequencer page: one lane per pitch, nothing quantised; the take sets a 1/4 to 16 bar loop and a tempo.",
+        "Overdub with shift: new notes go in live and replace only the old notes they cover; undo and redo with shift + left/right.",
+        "Every lane has its own speed, offset, trims, pitch, mute and reset every length (found automatically, or set by hand with blue).",
+        "Shift + T1/T2 halve or double the loop; shift + T3 held erases what the selected lane's playhead reads; shift + T4 commits.",
+        "Commit writes what is playing into plain 1.00x lanes, all exactly the loop long, so they start together.",
+        "Keys on any screen but the sequencer page play the lanes from the top, transposed; orange starts and stops them.",
+        "Settings (shift + COM, T1, PACKS, LOOPLANES): shift rec hold or tap, and auto double for overdubs that run past the loop's end.",
+        "Arrows show lanes above or below the page; the page holds its picture between frames, so it draws lightly."
+      ]
+    }
+  ]
+}

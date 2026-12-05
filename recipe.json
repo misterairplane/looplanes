@@ -1,0 +1,73 @@
+{
+  "about": "looplanes: a piano-roll looper for the OP-1 field. Shift and play to record one lane per pitch, unquantised; the first take sets the loop (1/4 to 16 bars) and a tempo. Overdubs replace what the playhead passes over. Lanes have their own speed, offset, trims, pitch, mute and reset every; commit writes what plays as plain notes. Orange starts and stops; tape-screen keys play it transposed. A setting chooses holding shift or tapping it to record. It changes no place of the firmware and needs the base.",
+  "name": "looplanes",
+  "version": 1,
+  "interface": 1,
+  "build": "build_r4c_looplanes",
+  "sources": [
+    "examples/looplanes/looplanes.cpp",
+    "examples/looplanes/looplanes_card.s",
+    "examples/looplanes/looplanes_pictures.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [
+    {
+      "name": "looplanes.svg",
+      "file": "examples/looplanes/looplanes.svg.make"
+    }
+  ],
+  "card": {
+    "level": 6,
+    "frame": "looplanes_frame",
+    "pick": null,
+    "pictures": true,
+    "input": "looplanes_input",
+    "folders": [],
+    "asks": [
+      {
+        "kind": "sequencer",
+        "name": "looplanes",
+        "synth_only": false,
+        "all_midi": true,
+        "shown": "looplanes_shown",
+        "tick": "looplanes_tick",
+        "key": "looplanes_key",
+        "run": "looplanes_run",
+        "octave": "looplanes_octave",
+        "playing": "looplanes_playing"
+      },
+      {
+        "kind": "options",
+        "name": "looplanes",
+        "changed": null,
+        "open": null,
+        "options": [
+          {
+            "name": "shift rec",
+            "choices": [
+              "hold",
+              "tap"
+            ],
+            "first": 0,
+            "category": "packs"
+          },
+          {
+            "name": "auto double",
+            "choices": [
+              "off",
+              "on"
+            ],
+            "first": 0,
+            "category": "packs"
+          }
+        ]
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}
